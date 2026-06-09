@@ -1,0 +1,25 @@
+ML WORKFLOW
+1.	Data Collection
+Data collection is the first step in machine learning. In this step, we collect the data that we want to use for our project. The data can come from files, websites, surveys, sensors, or databases. Good quality data helps us build a better machine learning model.
+
+2.	Data Cleaning
+Data cleaning means removing errors and fixing problems in the dataset. We check for missing values, duplicate records, and incorrect data. Clean data helps the model learn correctly and improves accuracy.
+
+3.	Feature Selection
+Feature selection means choosing the important columns from the dataset. These columns are used as inputs for the model. Selecting useful features helps the model make better predictions and reduces unnecessary data.
+
+4.	Train-Test Split
+The dataset is divided into two parts: training data and testing data. Usually, 80% of the data is used for training and 20% is used for testing. This helps us check how well the model works on new data.
+
+5.	Model Training
+In this step, the machine learning algorithm learns from the training data. The model studies the relationship between features and the target value. After training, it can make predictions on new data.
+
+6.	Testing
+Testing is done using the test dataset. The model predicts results for the test data. These predictions are compared with the actual values to see how well the model performs.
+
+7.	Evaluation
+Evaluation helps us measure the performance of the model. Metrics such as MAE and R² Score are used. These values tell us whether the model is making accurate predictions or not.
+
+8.	Prediction
+Prediction is the final step of the machine learning workflow. After training and testing, the model can be used to predict results for new data. In this assignment, the model predicts student marks based on study hours, attendance, and assignments.
+

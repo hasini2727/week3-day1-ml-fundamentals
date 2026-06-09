@@ -1,0 +1,46 @@
+PART 5
+1)What is the slope?
+The slope is the coefficient value of each feature in the model. It shows how much the marks may change when a feature increases by one unit while keeping other features constant.
+
+2)What is the intercept?
+The intercept is the starting value of the model when all feature values are zero.
+
+3)What do they mean?
+The slope and intercept are used by the linear regression model to calculate predictions. They help the model find the relationship between the input features and marks.
+
+
+PART 7
+The student with the highest prediction error can be identified from the Actual vs Predicted table. The row with the highest difference value has the highest prediction error.
+ 
+
+PART 8 
+1)What is MAE?
+MAE stands for Mean Absolute Error. It shows the average difference between actual values and predicted values.
+
+2)What is R² Score?
+R² Score shows how well the model fits the data. A value closer to 1 means better performance.
+
+3)Is your model performing well?
+Yes. The model is performing well because the MAE is low and the R² Score is close to 1.
+
+ 
+PART 10
+
+1) What is Machine Learning?
+Machine Learning is a branch of Artificial Intelligence that allows computers to learn from data and make predictions without being explicitly programmed for every task. Instead of following fixed instructions, the computer finds patterns from data and uses them to make decisions. Machine learning is widely used in many applications such as recommendation systems, image recognition, and spam detection. It helps computers improve their performance based on experience. The more useful data available, the better the model can learn. Today, machine learning is used in many industries because it can solve problems faster and more efficiently. It is one of the most important technologies in modern software development.
+
+2) What is Linear Regression?
+Linear Regression is a simple machine learning algorithm used to predict numerical values. It finds the relationship between input features and an output value. The algorithm tries to fit a straight line that best represents the data. It is commonly used for prediction tasks such as marks prediction, salary prediction, and house price prediction. Linear Regression is easy to understand and implement, making it one of the most popular algorithms for beginners. It helps us understand how different features affect the target variable. In this assignment, it is used to predict student marks.
+
+3) What are Features?
+Features are the input variables used by a machine learning model. They provide information that helps the model make predictions. In this assignment, Study_Hours, Attendance, and Assignments are features. Features play an important role because the model learns from them. Good features usually improve prediction accuracy. Different machine learning projects may use different types of features depending on the problem being solved. Selecting relevant features helps the model perform better and reduces unnecessary complexity.
+
+4)What are Labels?
+Labels are the output values that the machine learning model tries to predict. They are also called target variables. During training, the model learns the relationship between features and labels. In this assignment, Marks is the label because it is the value being predicted. Labels are very important in supervised learning because they provide the correct answers for the model to learn from. Without labels, the model cannot compare its predictions with actual results during training.
+
+5)What is the difference between Training Data and Testing Data?
+Training data is used to teach the machine learning model. The model learns patterns and relationships from this data. Testing data is used after training to check how well the model performs on unseen data. Training data helps build the model, while testing data helps evaluate it. Keeping these two datasets separate is important because it prevents the model from simply memorizing the data. A good model should perform well on both training and testing data. This process helps measure the model's ability to make accurate predictions.
+
+6)Where is Machine Learning used in real life?
+Machine Learning is used in many real-life applications. Online shopping websites use it to recommend products to customers. Streaming platforms use it to suggest movies and songs. Email services use machine learning to detect spam messages. Banks use it for fraud detection and risk analysis. Hospitals use it to help doctors analyze medical data. Social media platforms use it to personalize content for users. Self-driving cars and virtual assistants also use machine learning technologies. Because of its wide range of applications, machine learning has become an important part of modern technology and everyday life.
+
